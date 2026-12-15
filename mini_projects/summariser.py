@@ -297,7 +297,7 @@ def _run_tests() -> None:
             raise NotImplementedError
         t = Transaction(date(2026, 1, 1), "Uber", -2500, "NGN", "transport")
         try:
-            t.amount_minor = 0
+            t.amount_minor = 0  # pyright: ignore[reportAttributeAccessIssue]
         except Exception:
             return t.merchant == "Uber"
         return False  # it should be frozen
