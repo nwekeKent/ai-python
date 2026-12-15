@@ -1,0 +1,30 @@
+date,merchant,amount,currency,category
+2026-10-01,Salary,450000.00,NGN,income
+2026-10-02,Uber,-2500.00,NGN,transport
+2026-10-03,Netflix,-12.99,GBP,entertainment
+2026-10-04,Shoprite,-15400.50,NGN,groceries
+2026-10-05,Bolt,-1800.00,NGN,transport
+2026-10-07,Spotify,-10.99,GBP,entertainment
+2026-10-09,Chicken Republic,-4200.00,NGN,food
+2026-10-10,Amazon,-34.50,USD,shopping
+2026-10-12,Uber,-3100.00,NGN,transport
+2026-10-15,Freelance,250.00,USD,income
+2026-10-18,Shoprite,-22150.00,NGN,groceries
+2026-10-20,MTN Airtime,-2000.00,NGN,utilities
+2026-10-22,Mama Put,not-a-number,NGN,food
+2026-10-28,Ikeja Electric,-15000.00,NGN,utilities
+2026-11-01,Salary,450000.00,NGN,income
+2026-11-02,Bolt,-2200.00,NGN,transport
+2026-11-03,Netflix,-12.99,GBP,entertainment
+2026-11-05,Chicken Republic,-3800.00,NGN,food
+2026-11-07,Spotify,-10.99,GBP,entertainment
+2026-11-08,Udemy,-14.99,USD,education
+2026-11-10,Shoprite,-18900.00,NGN,groceries
+2026-11-12,Uber,-2750.00,NGN,transport
+2026-11-31,Bolt,-1500.00,NGN,transport
+2026-11-14,Mystery Shop,-50.00,XYZ,shopping
+2026-11-15,Jumia,-27500.00,NGN,
+2026-11-18,AWS,-3.20,USD,cloud
+2026-11-20,MTN Airtime,-2000.00,NGN,utilities
+2026-11-25,Ikeja Electric,-15000.00,NGN,utilities
+2026-11-28,Freelance,300.00,USD,income
